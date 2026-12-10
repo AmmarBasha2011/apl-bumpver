@@ -3,7 +3,7 @@
  "package": "bumpver",
  "version": "1.0.0",
  "title": "مكتبة bumpver للغة APL",
- "description": "مكتبة bumpver للغة APL. كلمات عربية للغة APL تلف حزمة bumpver.",
+ "description": "رفع الإصدارات في ملفات المشروع بأسماء عربية: الإعداد الافتراضي وكتابة المحتوى.",
  "entry": "bumpver_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
